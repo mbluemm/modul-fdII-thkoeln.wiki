@@ -1,0 +1,1 @@
+Documentation of the -> [Lia Script Markdown](https://liascript.github.io/course/?https://raw.githubusercontent.com/liaScript/docs/master/README.md#1)
